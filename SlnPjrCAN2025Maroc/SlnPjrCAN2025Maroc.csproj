@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A87BBB7A-AD92-46BB-9E24-04E81169CA69}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SlnPjrCAN2025Maroc</RootNamespace>
+    <AssemblyName>SlnPjrCAN2025Maroc</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FrmDemarrage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDemarrage.Designer.cs">
+      <DependentUpon>FrmDemarrage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmEncadreurDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmEncadreurDetails.Designer.cs">
+      <DependentUpon>FrmEncadreurDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmEncadreurListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmEncadreurListe.Designer.cs">
+      <DependentUpon>FrmEncadreurListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmEtudiantDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmEtudiantDetails.Designer.cs">
+      <DependentUpon>FrmEtudiantDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHotelDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHotelDetails.Designer.cs">
+      <DependentUpon>FrmHotelDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHotelListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHotelListe.Designer.cs">
+      <DependentUpon>FrmHotelListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmJoueurDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmJoueurDetails.Designer.cs">
+      <DependentUpon>FrmJoueurDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmJoueurListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmJoueurListe.Designer.cs">
+      <DependentUpon>FrmJoueurListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmNationDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmNationDetails.Designer.cs">
+      <DependentUpon>FrmNationDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmNationListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmNationListe.Designer.cs">
+      <DependentUpon>FrmNationListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPrincipale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPrincipale.Designer.cs">
+      <DependentUpon>FrmPrincipale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSejourDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSejourDetails.Designer.cs">
+      <DependentUpon>FrmSejourDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSejourListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSejourListe.Designer.cs">
+      <DependentUpon>FrmSejourListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUtilisateurDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUtilisateurDetails.Designer.cs">
+      <DependentUpon>FrmUtilisateurDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUtilisateurListe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUtilisateurListe.Designer.cs">
+      <DependentUpon>FrmUtilisateurListe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModeAppel.cs" />
+    <Compile Include="mUtilities.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FrmDemarrage.resx">
+      <DependentUpon>FrmDemarrage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEncadreurDetails.resx">
+      <DependentUpon>FrmEncadreurDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEncadreurListe.resx">
+      <DependentUpon>FrmEncadreurListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEtudiantDetails.resx">
+      <DependentUpon>FrmEtudiantDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHotelDetails.resx">
+      <DependentUpon>FrmHotelDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHotelListe.resx">
+      <DependentUpon>FrmHotelListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmJoueurDetails.resx">
+      <DependentUpon>FrmJoueurDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmJoueurListe.resx">
+      <DependentUpon>FrmJoueurListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmNationDetails.resx">
+      <DependentUpon>FrmNationDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmNationListe.resx">
+      <DependentUpon>FrmNationListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPrincipale.resx">
+      <DependentUpon>FrmPrincipale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSejourDetails.resx">
+      <DependentUpon>FrmSejourDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSejourListe.resx">
+      <DependentUpon>FrmSejourListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUtilisateurDetails.resx">
+      <DependentUpon>FrmUtilisateurDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUtilisateurListe.resx">
+      <DependentUpon>FrmUtilisateurListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
